@@ -1,0 +1,147 @@
+/* ===== General Reset ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', Arial, sans-serif;
+}
+
+/* ===== Body ===== */
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #3b82f6);
+}
+
+/* ===== Container ===== */
+.container {
+    background: #ffffff;
+    padding: 50px 35px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.container:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+
+/* ===== Headings ===== */
+.container h2 {
+    color: #1e3a8a;
+    margin-bottom: 30px;
+    font-size: 28px;
+    font-weight: 600;
+}
+
+/* ===== Input Groups ===== */
+.input-group {
+    position: relative;
+    margin: 12px 0;
+}
+
+.input-group i {
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: #9ca3af;
+    font-size: 16px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 14px 45px 14px 40px;
+    border: 1px solid #d1d5db;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.input-group input:focus {
+    border-color: #3b82f6;
+    box-shadow: 0 0 8px rgba(59, 130, 246, 0.4);
+    outline: none;
+}
+
+#togglePassword {
+    position: absolute;
+    top: 50%;
+    right: 15px;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #9ca3af;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+#togglePassword:hover {
+    color: #3b82f6;
+}
+
+/* ===== Buttons ===== */
+.container button {
+    width: 100%;
+    padding: 14px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+    margin-top: 15px;
+}
+
+.container button:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+/* ===== Error Messages ===== */
+.container small {
+    display: block;
+    color: #dc2626;
+    margin-top: 5px;
+    font-size: 13px;
+}
+
+/* ===== Toggle Text ===== */
+.container p.toggle-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #6b7280;
+}
+
+.container p.toggle-text a {
+    color: #3b82f6;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.container p.toggle-text a:hover {
+    text-decoration: underline;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 480px) {
+    .container {
+        padding: 35px 25px;
+    }
+
+    .container h2 {
+        font-size: 24px;
+    }
+
+    .container button {
+        font-size: 15px;
+    }
+}

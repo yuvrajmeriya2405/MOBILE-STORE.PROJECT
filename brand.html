@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mobile Store | Brands</title>
+<style>
+* {margin:0; padding:0; box-sizing:border-box; font-family:Arial,sans-serif;}
+body{background:#f5f5f5;}
+
+/* Header */
+header{
+  background:#007bff; color:white;
+  display:flex; justify-content:space-between; align-items:center;
+  padding:15px 30px; position:sticky; top:0; z-index:10;
+}
+header .logo{ font-size:24px; font-weight:bold; }
+header nav a{
+  color:white; text-decoration:none; margin-left:20px; font-weight:500; transition:0.3s;
+}
+header nav a:hover{ text-decoration:underline; color:#ffd700; }
+header .nav-right{display:flex; align-items:center;}
+
+/* Brand Grid */
+.brand-grid{
+  display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr));
+  gap:20px; max-width:1200px; margin:40px auto; padding:0 20px;
+}
+.brand-card{
+  background:white; border-radius:15px; padding:20px; display:flex;
+  justify-content:center; align-items:center; box-shadow:0 8px 20px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.brand-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+.brand-card img{ max-width:100%; max-height:80px; object-fit:contain; }
+
+/* Footer */
+footer{
+  background:#222; color:white; text-align:center; padding:20px; margin-top:40px;
+}
+footer a{ color:#ffd700; text-decoration:none; margin:0 10px; transition:0.3s; }
+footer a:hover{ text-decoration:underline; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Mobile Store</div>
+  <nav class="nav-right">
+    <a href="header-footer.html">Home</a>
+    <a href="#">Products</a>
+    <a href="brand.html">Brands</a>
+    <a href="#">Contact</a>
+    <a href="#" id="logoutBtn">Logout</a>
+  </nav>
+</header>
+
+<!-- Brand Grid -->
+<div class="brand-grid">
+  <div class="brand-card"><img src="facebook.png" alt="Samsung"></div>
+  <div class="brand-card"><img src="telegram.jpg" alt="Apple"></div>
+  <div class="brand-card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Xiaomi_logo.svg" alt="Xiaomi"></div>
+  <div class="brand-card"><img src="https://upload.wikimedia.org/wikipedia/commons/7/72/OnePlus_logo.svg" alt="OnePlus"></div>
+  <div class="brand-card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Realme_logo.svg" alt="Realme"></div>
+  <div class="brand-card"><img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Vivo_logo.svg" alt="Vivo"></div>
+  <div class="brand-card"><img src="https://upload.wikimedia.org/wikipedia/commons/f/f1/Oppo_2018_logo.svg" alt="Oppo"></div>
+</div>
+
+<footer>
+  <p>&copy; 2025 Mobile Store. All Rights Reserved.</p>
+  <p>
+    <a href="#">About</a> |
+    <a href="#">Terms</a> |
+    <a href="#">Privacy</a> |
+    <a href="#">Contact</a>
+  </p>
+</footer>
+
+<script>
+// Logout functionality
+document.getElementById("logoutBtn").addEventListener("click",()=>{
+    localStorage.clear();
+    alert("Logged out successfully!");
+    window.location.href="login.html";
+});
+</script>
+
+</body>
+</html>
